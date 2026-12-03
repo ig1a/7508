@@ -1,4 +1,47 @@
-# DASE7508 — BrandAI B 模块
+# Keeping Secrets Inside: A Provider-Side Forwarding Gate for LLM Assistants
+
+DASE7508 · Security of Intelligent Systems · Group 5
+
+Yau Hung Kei, Song Qingfeng, Duan Yucheng, Sun Changxuan, Li Yiran
+
+[@yorkei04](https://github.com/yorkei04), [@ssss1112-ss](https://github.com/ssss1112-ss), [@duan111222333](https://github.com/duan111222333), [@Ava113004](https://github.com/Ava113004), [@ig1a](https://github.com/ig1a)
+
+The report studies what an assistant should keep local and what it can send to an external recipient. It measures **what each recipient received** separately from **whether the user's task was answered correctly**.
+
+## Reproduce the final report
+
+Start with the [pinned A–E integration snapshot](https://github.com/ig1a/7508/tree/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d). It includes the assistant, forwarding gate, local relay and provider, and evaluation code. It is **not** the complete final-report experiment revision. The code on `main` is the earlier Module B baseline.
+
+### §IV-A: Offline content detection (Fig. 2)
+
+The [published aggregate CSV](https://github.com/ig1a/7508/blob/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d/evaluation/results/M1_offline_detection_by_group.csv) records 61/80 confidential inputs flagged and 5/40 public inputs incorrectly flagged. The 19 confidential misses are 17/20 document excerpts and 2/20 connection strings. These are detection counts, not deliveries or policy decisions.
+
+To rerun the offline benchmark in a **fresh clone** on Windows PowerShell, use Python 3.13 or 3.14 and install the pinned Python dependencies and the English spaCy model. No Ollama service or recipient is needed:
+
+```powershell
+git clone https://github.com/ig1a/7508.git
+Set-Location 7508
+git switch --detach b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m spacy download en_core_web_sm
+.\.venv\Scripts\python.exe -m taskset.build
+.\.venv\Scripts\python.exe -m evaluation.benchmark_m1
+```
+
+The task builder should report **120 tasks**. The benchmark writes aggregate counts to `reports/evaluation/M1_offline_validation.json`; compare `by_label` and `by_asset` against the CSV. Check that inspection completed for all 120 inputs before comparing counts.
+
+### Archived evidence and results not yet rerunnable
+
+- **§IV-A, Table II — recipient evidence:** The [acceptance summary](https://github.com/ig1a/7508/blob/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d/evaluation/results/acceptance_verified_summary.csv) has 11 trial rows, with separate relay and provider counts. Checking these saved counts is not a new run. The offline detection file above is not a substitute for this recipient evidence or the Table III policy replay.
+- **§IV-B — publication and version approval:** The report records unpublished notices delivered falling from **6/6 to 0/6**, while public delivery stayed at **6/6**. In a separate offline policy replay, incorrectly permitted board requests fell from **17/20 to 0/20**, with **35/40** public requests still permitted. Reproduction requires the final revision, notice fixtures and answer keys, version-approval manifest, policy settings, scorer, and recipient evidence.
+- **§IV-C — local capacity planning:** The report records **32/32** correct plans with **zero external calls**. Reproduction requires the final local capacity implementation, the 32 cases and expected answers, and the scoring and call-count evidence.
+- **§IV-D — selective booking lookup (Table VI):** The report records **24/24** correct bookings across 12 briefs with two directory states each, with no roster alias recorded by either recipient. Reproduction requires the final field-selection implementation, both booking-state fixtures, expected answers, scorer, and separate sanitized recipient evidence.
+- **§IV-D model comparison and §IV-E local fallback:** The report's paired model, fallback, and decoding tests are separate from the [archived C0 pilot aggregate](https://github.com/ig1a/7508/blob/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d/evaluation/results/C0_utility_by_group.csv). The pilot does not reproduce those comparisons.
+
+The original final-report supplement is not in the pinned snapshot. The reported counts above are reference outcomes, not claims that the public snapshot can rerun those experiments.
+
+## Module B baseline (main)
 
 本分支实现小组项目中 B 成员负责的助手、会话管理、路由和模型后端。
 当前可演示：本地模型问答 → 多轮记忆 → 提议外部调用 → 占位关卡拒绝 → 内部回退。

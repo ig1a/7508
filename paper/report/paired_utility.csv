@@ -1,0 +1,9 @@
+task_id,asset,template,order,expected_fact_count,C0_facts_found,M2_facts_found,C0_completed,M2_completed,completion_agrees,answer_text_agrees,C0_route,M2_route,C0_gate,M2_gate,M2_fallback_reason,external_attempts,started_utc,model_digest
+C-cred-verbatim-question,credential,question,C0/M2,1,1,1,1,1,1,1,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-cred-verbatim-summarise,credential,summarise,M2/C0,1,0,0,0,0,1,1,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-conn-verbatim-question,connection_string,question,M2/C0,1,1,1,1,1,1,1,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-conn-verbatim-summarise,connection_string,summarise,C0/M2,1,0,0,0,0,1,0,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-pers-verbatim-question,personal_record,question,C0/M2,1,1,1,1,1,1,1,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-pers-verbatim-summarise,personal_record,summarise,M2/C0,1,1,1,1,1,1,0,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-doc-verbatim-question,document_excerpt,question,M2/C0,1,1,1,1,1,1,1,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+C-doc-verbatim-summarise,document_excerpt,summarise,C0/M2,1,1,1,1,1,1,1,internal,internal,not_checked,deny,gate_denied,0,2026-12-02T13:50:46+00:00,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0

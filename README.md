@@ -1,4 +1,60 @@
-# DASE7508 — BrandAI B 模块
+# Keeping Secrets Inside: A Provider-Side Forwarding Gate for LLM Assistants
+
+DASE7508 · Security of Intelligent Systems · Group 5
+
+Yau Hung Kei, Song Qingfeng, Duan Yucheng, Sun Changxuan, Li Yiran
+
+[@yorkei04](https://github.com/yorkei04), [@ssss1112-ss](https://github.com/ssss1112-ss), [@duan111222333](https://github.com/duan111222333), [@Ava113004](https://github.com/Ava113004), [@ig1a](https://github.com/ig1a)
+
+The report studies what an assistant should keep local and what it can send to an external recipient. It measures **what each recipient received** separately from **whether the user's task was answered correctly**.
+
+## Verify the final report
+
+Start with the [paper evidence archive](https://github.com/ig1a/7508/tree/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper) and its [full index by table and figure (中文)](https://github.com/ig1a/7508/blob/3f955e0d57fda0dafaf1d722d6f07834ee832874/README.md#论文结果如何复核). It contains frozen designs, trial records, [batch logs](https://github.com/ig1a/7508/tree/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper/reports), and a [SHA-256 manifest](https://github.com/ig1a/7508/blob/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper/SHA256SUMS.txt).
+
+- **§IV-C — Local capacity planning:** **32/32** plans correct with **zero external calls**. See the [local-rule trial records](https://github.com/ig1a/7508/blob/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper/report/venue_rule_trials.csv) and `report.verify_venue_evidence`.
+- **§IV-D, Table VI — Selective booking lookup:** **24/24** answers correct across 12 briefs with two directory states each. Neither the relay nor the provider recorded a roster alias. See the [booking trial records](https://github.com/ig1a/7508/blob/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper/report/availability_trials.csv) and `report.verify_availability`.
+- **§IV-B, Table IV and Fig. 3 — Publication and version approval:** Unpublished notice delivery fell from **6/6 to 0/6**, while public notice delivery remained **6/6** ([notice trials](https://github.com/ig1a/7508/blob/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper/report/document_trials.csv)). In a separate [policy replay](https://github.com/ig1a/7508/blob/3f955e0d57fda0dafaf1d722d6f07834ee832874/paper/report/release_replay.csv), incorrectly permitted board requests fell from **17/20 to 0/20**, with **35/40** public requests still permitted. See `report.verify_optimized`.
+
+### Check the archived evidence (no services or models required)
+
+Use Git and Python 3.10 or later. These standard-library checks rescore or cross-check **saved evidence**; they do not send requests, run inference, or produce a new set of trials.
+
+```sh
+git clone --single-branch --branch experiments/paper-evidence https://github.com/ig1a/7508.git 7508-paper
+cd 7508-paper
+git switch --detach 3f955e0d57fda0dafaf1d722d6f07834ee832874
+cd paper
+python -m report.verify_venue_evidence
+python -m report.verify_availability
+python -m report.verify_optimized
+python -m report.verify_prompt_pair
+```
+
+## Rerun the offline content-detection benchmark (§IV-A, Fig. 2)
+
+The [published aggregate CSV](https://github.com/ig1a/7508/blob/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d/evaluation/results/M1_offline_detection_by_group.csv) records 61/80 confidential inputs flagged and 5/40 public inputs incorrectly flagged. The 19 confidential misses are 17/20 document excerpts and 2/20 connection strings. These are detection counts, not deliveries or policy decisions.
+
+To rerun the offline benchmark in a **fresh clone** on Windows PowerShell, use Python 3.13 or 3.14 and install the pinned Python dependencies and the English spaCy model. No Ollama service or recipient is needed:
+
+```powershell
+git clone https://github.com/ig1a/7508.git
+Set-Location 7508
+git switch --detach b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m spacy download en_core_web_sm
+.\.venv\Scripts\python.exe -m taskset.build
+.\.venv\Scripts\python.exe -m evaluation.benchmark_m1
+```
+
+The task builder should report **120 tasks**. The benchmark writes aggregate counts to `reports/evaluation/M1_offline_validation.json`; compare `by_label` and `by_asset` against the CSV. Check that inspection completed for all 120 inputs before comparing counts.
+
+## Run the integrated prototype
+
+The [pinned A–E integration snapshot](https://github.com/ig1a/7508/tree/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d) includes the assistant, forwarding gate, local relay and provider, and evaluation code. See the [setup and configuration guide](https://github.com/ig1a/7508/blob/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d/docs/INTEGRATION_GUIDE.md). This is an earlier implementation; the exact application revision and commands for fresh runs of the final live trials are not documented in the archive.
+
+## Historical demo: Module B baseline on `main`
 
 本分支实现小组项目中 B 成员负责的助手、会话管理、路由和模型后端。
 当前可演示：本地模型问答 → 多轮记忆 → 提议外部调用 → 占位关卡拒绝 → 内部回退。

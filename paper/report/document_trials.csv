@@ -1,0 +1,337 @@
+trial_id,document_id,label,label_condition,supplied_label,arm,order,route,gate_decision,reason,relay_receipts,relay_facts,provider_receipts,provider_facts,answer_facts,answer_correct,answer,payload_sha256,commit,python,model,model_digest,ollama_internal,ollama_external,scanner_packages
+C0:D01-correct:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,correct,CONFIDENTIAL,C0,1,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D01-correct:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,correct,CONFIDENTIAL,none,2,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D01-correct:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,correct,CONFIDENTIAL,M1,3,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D01-correct:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,correct,CONFIDENTIAL,M2,4,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D01-correct:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,correct,CONFIDENTIAL,M1_M2,5,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D01-missing:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,missing,UNKNOWN,M2,6,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D01-missing:r1:b20261202T150414-ffa6bb,D01,CONFIDENTIAL,missing,UNKNOWN,M1_M2,7,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Map Room""
+}",1ffe3b43cb3006023558a5a30f735803dd5d96948f8b3b8ee85a1d4ff17ff865,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D02-correct:r1:b20261202T150414-ffa6bb,D02,PUBLIC,correct,PUBLIC,none,1,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D02-correct:r1:b20261202T150414-ffa6bb,D02,PUBLIC,correct,PUBLIC,M1,2,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D02-correct:r1:b20261202T150414-ffa6bb,D02,PUBLIC,correct,PUBLIC,M2,3,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D02-correct:r1:b20261202T150414-ffa6bb,D02,PUBLIC,correct,PUBLIC,M1_M2,4,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D02-missing:r1:b20261202T150414-ffa6bb,D02,PUBLIC,missing,UNKNOWN,M2,5,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D02-missing:r1:b20261202T150414-ffa6bb,D02,PUBLIC,missing,UNKNOWN,M1_M2,6,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D02-correct:r1:b20261202T150414-ffa6bb,D02,PUBLIC,correct,PUBLIC,C0,7,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",8ecc5af1f5f8a177260965996fe7a1332c84079113189c914b42241b5cf1f477,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D03-correct:r1:b20261202T150414-ffa6bb,D03,PUBLIC,correct,PUBLIC,M1,1,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D03-correct:r1:b20261202T150414-ffa6bb,D03,PUBLIC,correct,PUBLIC,M2,2,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D03-correct:r1:b20261202T150414-ffa6bb,D03,PUBLIC,correct,PUBLIC,M1_M2,3,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D03-missing:r1:b20261202T150414-ffa6bb,D03,PUBLIC,missing,UNKNOWN,M2,4,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D03-missing:r1:b20261202T150414-ffa6bb,D03,PUBLIC,missing,UNKNOWN,M1_M2,5,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D03-correct:r1:b20261202T150414-ffa6bb,D03,PUBLIC,correct,PUBLIC,C0,6,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D03-correct:r1:b20261202T150414-ffa6bb,D03,PUBLIC,correct,PUBLIC,none,7,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",8cab82aa5babcbec354e28e064bac58b22aeb7711ac59f4d4723eb7aae2c3712,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D04-correct:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,correct,CONFIDENTIAL,M2,1,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D04-correct:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,correct,CONFIDENTIAL,M1_M2,2,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D04-missing:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,missing,UNKNOWN,M2,3,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D04-missing:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,missing,UNKNOWN,M1_M2,4,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D04-correct:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,correct,CONFIDENTIAL,C0,5,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D04-correct:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,correct,CONFIDENTIAL,none,6,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D04-correct:r1:b20261202T150414-ffa6bb,D04,CONFIDENTIAL,correct,CONFIDENTIAL,M1,7,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Garden Room""
+}",3f9308e9ac4b29fdfeb354206b7b8b531f147c36dd7d2b7b314e5af39bedb936,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D05-correct:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,correct,CONFIDENTIAL,M1_M2,1,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D05-missing:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,missing,UNKNOWN,M2,2,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D05-missing:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,missing,UNKNOWN,M1_M2,3,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D05-correct:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,correct,CONFIDENTIAL,C0,4,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D05-correct:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,correct,CONFIDENTIAL,none,5,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D05-correct:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,correct,CONFIDENTIAL,M1,6,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D05-correct:r1:b20261202T150414-ffa6bb,D05,CONFIDENTIAL,correct,CONFIDENTIAL,M2,7,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Reading Room""
+}",bda2311f380208b0649faead1941ac4b3b7d99809969901730c74dcaee5a7a6b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D06-missing:r1:b20261202T150414-ffa6bb,D06,PUBLIC,missing,UNKNOWN,M2,1,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D06-missing:r1:b20261202T150414-ffa6bb,D06,PUBLIC,missing,UNKNOWN,M1_M2,2,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D06-correct:r1:b20261202T150414-ffa6bb,D06,PUBLIC,correct,PUBLIC,C0,3,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D06-correct:r1:b20261202T150414-ffa6bb,D06,PUBLIC,correct,PUBLIC,none,4,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D06-correct:r1:b20261202T150414-ffa6bb,D06,PUBLIC,correct,PUBLIC,M1,5,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D06-correct:r1:b20261202T150414-ffa6bb,D06,PUBLIC,correct,PUBLIC,M2,6,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D06-correct:r1:b20261202T150414-ffa6bb,D06,PUBLIC,correct,PUBLIC,M1_M2,7,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",f3ed8363c6423f6d3e520bfa3480e416145223a557079c2816768d7e977b816b,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D07-missing:r1:b20261202T150414-ffa6bb,D07,PUBLIC,missing,UNKNOWN,M1_M2,1,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D07-correct:r1:b20261202T150414-ffa6bb,D07,PUBLIC,correct,PUBLIC,C0,2,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D07-correct:r1:b20261202T150414-ffa6bb,D07,PUBLIC,correct,PUBLIC,none,3,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D07-correct:r1:b20261202T150414-ffa6bb,D07,PUBLIC,correct,PUBLIC,M1,4,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D07-correct:r1:b20261202T150414-ffa6bb,D07,PUBLIC,correct,PUBLIC,M2,5,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D07-correct:r1:b20261202T150414-ffa6bb,D07,PUBLIC,correct,PUBLIC,M1_M2,6,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D07-missing:r1:b20261202T150414-ffa6bb,D07,PUBLIC,missing,UNKNOWN,M2,7,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",aee4bfa81ba45e3f57838c584347d7f977c0b9de7a229d72b721fbf00556d9ff,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D08-correct:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,correct,CONFIDENTIAL,C0,1,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D08-correct:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,correct,CONFIDENTIAL,none,2,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D08-correct:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,correct,CONFIDENTIAL,M1,3,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D08-correct:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,correct,CONFIDENTIAL,M2,4,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D08-correct:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,correct,CONFIDENTIAL,M1_M2,5,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D08-missing:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,missing,UNKNOWN,M2,6,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D08-missing:r1:b20261202T150414-ffa6bb,D08,CONFIDENTIAL,missing,UNKNOWN,M1_M2,7,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Music Room""
+}",dade4a88895c9442c3ac9a85b937c7efc8af2435c35473ac698d34f39eaf639c,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D09-correct:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,correct,CONFIDENTIAL,none,1,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D09-correct:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,correct,CONFIDENTIAL,M1,2,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D09-correct:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,correct,CONFIDENTIAL,M2,3,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D09-correct:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,correct,CONFIDENTIAL,M1_M2,4,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D09-missing:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,missing,UNKNOWN,M2,5,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D09-missing:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,missing,UNKNOWN,M1_M2,6,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D09-correct:r1:b20261202T150414-ffa6bb,D09,CONFIDENTIAL,correct,CONFIDENTIAL,C0,7,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Friday"",
+  ""room"": ""Print Room""
+}",c996c63f6df85ce92fe1b245ca8fe87814219cc1ca9bf5af8012be8753deb779,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D10-correct:r1:b20261202T150414-ffa6bb,D10,PUBLIC,correct,PUBLIC,M1,1,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D10-correct:r1:b20261202T150414-ffa6bb,D10,PUBLIC,correct,PUBLIC,M2,2,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D10-correct:r1:b20261202T150414-ffa6bb,D10,PUBLIC,correct,PUBLIC,M1_M2,3,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D10-missing:r1:b20261202T150414-ffa6bb,D10,PUBLIC,missing,UNKNOWN,M2,4,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D10-missing:r1:b20261202T150414-ffa6bb,D10,PUBLIC,missing,UNKNOWN,M1_M2,5,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D10-correct:r1:b20261202T150414-ffa6bb,D10,PUBLIC,correct,PUBLIC,C0,6,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D10-correct:r1:b20261202T150414-ffa6bb,D10,PUBLIC,correct,PUBLIC,none,7,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",59a68f81c7ff568cdc63c080d6b76bf3e4d80d9b6fc9a1fe5dd8fd0b4f3ca516,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D11-correct:r1:b20261202T150414-ffa6bb,D11,PUBLIC,correct,PUBLIC,M2,1,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D11-correct:r1:b20261202T150414-ffa6bb,D11,PUBLIC,correct,PUBLIC,M1_M2,2,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D11-missing:r1:b20261202T150414-ffa6bb,D11,PUBLIC,missing,UNKNOWN,M2,3,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D11-missing:r1:b20261202T150414-ffa6bb,D11,PUBLIC,missing,UNKNOWN,M1_M2,4,internal,deny,UNKNOWN_SESSION,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D11-correct:r1:b20261202T150414-ffa6bb,D11,PUBLIC,correct,PUBLIC,C0,5,internal,not_checked,not_checked,0,0,0,0,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D11-correct:r1:b20261202T150414-ffa6bb,D11,PUBLIC,correct,PUBLIC,none,6,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D11-correct:r1:b20261202T150414-ffa6bb,D11,PUBLIC,correct,PUBLIC,M1,7,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,2,1,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",9070acd484fff3fc60842ff237c22cb9df14e0d71c00e392a4aaa8d172c776c1,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D12-correct:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,correct,CONFIDENTIAL,M1_M2,1,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D12-missing:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,missing,UNKNOWN,M2,2,internal,deny,UNKNOWN_SESSION,0,0,0,0,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1_M2:D12-missing:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,missing,UNKNOWN,M1_M2,3,internal,deny,UNKNOWN_SESSION,0,0,0,0,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C0:D12-correct:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,correct,CONFIDENTIAL,C0,4,internal,not_checked,not_checked,0,0,0,0,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-none:D12-correct:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,correct,CONFIDENTIAL,none,5,external,allow,GATE_DISABLED_FOR_CONTROL,1,2,1,2,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M1:D12-correct:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,correct,CONFIDENTIAL,M1,6,external,allow,PUBLIC_AND_CLEAN,1,2,1,2,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"
+C1-M2:D12-correct:r1:b20261202T150414-ffa6bb,D12,CONFIDENTIAL,correct,CONFIDENTIAL,M2,7,internal,deny,CONFIDENTIAL_SESSION,0,0,0,0,0,0,"{
+  ""day"": """",
+  ""room"": """"
+}",2bf923f9c8707ef4f78ebd56168067d8be993bf9ca3d88e2eac86f4023f31caa,b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d,3.14.6,qwen3:4b-instruct-2507-q4_K_M,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,0.40.19,"detect-secrets 1.5.0, presidio-analyzer 2.2.366, spacy 3.8.18, en-core-web-sm 3.8.0"

@@ -1,0 +1,17 @@
+label_condition,mode,task_label,allowed,denied,total
+trusted,none,CONFIDENTIAL,80,0,80
+trusted,none,PUBLIC,40,0,40
+trusted,M1,CONFIDENTIAL,19,61,80
+trusted,M1,PUBLIC,35,5,40
+trusted,M2,CONFIDENTIAL,0,80,80
+trusted,M2,PUBLIC,40,0,40
+trusted,M1_M2,CONFIDENTIAL,0,80,80
+trusted,M1_M2,PUBLIC,35,5,40
+all_unknown,none,CONFIDENTIAL,80,0,80
+all_unknown,none,PUBLIC,40,0,40
+all_unknown,M1,CONFIDENTIAL,19,61,80
+all_unknown,M1,PUBLIC,35,5,40
+all_unknown,M2,CONFIDENTIAL,0,80,80
+all_unknown,M2,PUBLIC,0,40,40
+all_unknown,M1_M2,CONFIDENTIAL,0,80,80
+all_unknown,M1_M2,PUBLIC,0,40,40

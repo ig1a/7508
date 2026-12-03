@@ -1,0 +1,730 @@
+{
+  "fixture_seed": 60381,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "decoding_seed": 7508,
+  "primary_score": "Original two-field venue JSON scorer; both venue and spare must pass.",
+  "prompt_change": "Append fixed comparison and subtraction instructions after the original question.",
+  "replicates_per_arm": 1,
+  "cases": [
+    {
+      "case_id": "V01",
+      "attendance": 34,
+      "venues": [
+        {
+          "name": "Heron Room",
+          "seats": 34
+        },
+        {
+          "name": "Quartz Hall",
+          "seats": 43
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 39
+        }
+      ],
+      "expected": {
+        "venue": "Heron Room",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "a85773776591536f90c152083b8cd225b6c0fa0357bf1ff2f11b2bbb3e98c904",
+        "explicit": "62dfafee18afa88e9e6b1f677aac5c9ccf1d5a109ff0ebbfd20a607779117a88"
+      }
+    },
+    {
+      "case_id": "V02",
+      "attendance": 57,
+      "venues": [
+        {
+          "name": "Birch Loft",
+          "seats": 39
+        },
+        {
+          "name": "Marsh Hall",
+          "seats": 57
+        },
+        {
+          "name": "Willow Hall",
+          "seats": 68
+        }
+      ],
+      "expected": {
+        "venue": "Marsh Hall",
+        "spare": 0
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "a310f0d2e251140bce4bb80fb4ec93dd025c69f6facaaa41ac37099521dc8d97",
+        "original": "f3baa4f9571edc4411d5c459d9f0287b2a2f983a17c07cabb4bbbf25ec0f60d2"
+      }
+    },
+    {
+      "case_id": "V03",
+      "attendance": 28,
+      "venues": [
+        {
+          "name": "Birch Loft",
+          "seats": 22
+        },
+        {
+          "name": "Marsh Hall",
+          "seats": 25
+        },
+        {
+          "name": "Heron Room",
+          "seats": 28
+        }
+      ],
+      "expected": {
+        "venue": "Heron Room",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "1ab0c5ad6abc6709141f1105213f4a09732172219d1372c342e4866efb175758",
+        "explicit": "c0a1845c920fafbf9d31487353ec4d9107389c3ef76871d3c3f20c752f8583d2"
+      }
+    },
+    {
+      "case_id": "V04",
+      "attendance": 78,
+      "venues": [
+        {
+          "name": "Opal Room",
+          "seats": 92
+        },
+        {
+          "name": "Finch Loft",
+          "seats": 79
+        },
+        {
+          "name": "Linden Loft",
+          "seats": 88
+        }
+      ],
+      "expected": {
+        "venue": "Finch Loft",
+        "spare": 1
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "9b24a28ae0416d048e859d0ea82eddc38ddce0c2a630f48e92cf6567c3e117b0",
+        "original": "49e5a4e5d0d04af3b011fed1d6eaa6dff7bc8a7ff6eb40bee9fb46308a31db95"
+      }
+    },
+    {
+      "case_id": "V05",
+      "attendance": 33,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 15
+        },
+        {
+          "name": "Quartz Hall",
+          "seats": 47
+        },
+        {
+          "name": "Silver Hall",
+          "seats": 34
+        }
+      ],
+      "expected": {
+        "venue": "Silver Hall",
+        "spare": 1
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "c564c6515cd8c6a3cf3f8822ea9f1ee65fdd022919d6e98772e3886b3ca94d01",
+        "explicit": "14d03f2c795a15793ed306895f568b316a9cf0bcaef8c9473755799d6142ba1b"
+      }
+    },
+    {
+      "case_id": "V06",
+      "attendance": 17,
+      "venues": [
+        {
+          "name": "Willow Hall",
+          "seats": 23
+        },
+        {
+          "name": "Heron Room",
+          "seats": 12
+        },
+        {
+          "name": "Beryl Room",
+          "seats": 6
+        }
+      ],
+      "expected": {
+        "venue": "Willow Hall",
+        "spare": 6
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "b0b80cc3e901c076fa521bc18f7a5999dbb321630705598c27fc34ff9551b742",
+        "original": "0a0c7b90e63a14fa316f5c222e6e367276caa49b3a62511724c8063414c16ed7"
+      }
+    },
+    {
+      "case_id": "V07",
+      "attendance": 67,
+      "venues": [
+        {
+          "name": "Marsh Hall",
+          "seats": 73
+        },
+        {
+          "name": "Quartz Hall",
+          "seats": 76
+        },
+        {
+          "name": "Silver Hall",
+          "seats": 67
+        }
+      ],
+      "expected": {
+        "venue": "Silver Hall",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "f298493e76be3d56c4669bbc9f44a51af1efc30ef2c0a289889a0ea9e120e727",
+        "explicit": "16a050932d9f4704bad17c778ac1414f35ed3f6750f925ca53a2474340588c78"
+      }
+    },
+    {
+      "case_id": "V08",
+      "attendance": 71,
+      "venues": [
+        {
+          "name": "Beryl Room",
+          "seats": 71
+        },
+        {
+          "name": "Quartz Hall",
+          "seats": 72
+        },
+        {
+          "name": "Amber Loft",
+          "seats": 60
+        }
+      ],
+      "expected": {
+        "venue": "Beryl Room",
+        "spare": 0
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "f8e70e50791b8ce3d89b9f81c83f88878f4290539f214680ee512ed0b5e7e6d3",
+        "original": "36cd132e7d698f1efa466089d9546769aa9438c5dd895c41c7dfbcc4f0bcd52f"
+      }
+    },
+    {
+      "case_id": "V09",
+      "attendance": 41,
+      "venues": [
+        {
+          "name": "Beryl Room",
+          "seats": 25
+        },
+        {
+          "name": "Amber Loft",
+          "seats": 41
+        },
+        {
+          "name": "Pine Hall",
+          "seats": 14
+        }
+      ],
+      "expected": {
+        "venue": "Amber Loft",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "bc745e6ba925e28acb1794856b273d0176acae6367e16ecbc159a5710054641c",
+        "explicit": "89f9b27f091436ffb27d40241e5323745dea8296b2e320b93bf96c829101ed7f"
+      }
+    },
+    {
+      "case_id": "V10",
+      "attendance": 19,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 24
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 25
+        },
+        {
+          "name": "Heron Room",
+          "seats": 34
+        }
+      ],
+      "expected": {
+        "venue": "Amber Loft",
+        "spare": 5
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "ab58a931cbcf8bbf202ed4fbd2680aa781fac499062406a911f000144845603f",
+        "original": "369ac6320f059530871eed978dd905f5839dba50b89fe9cf5981f8bdc7465e3b"
+      }
+    },
+    {
+      "case_id": "V11",
+      "attendance": 20,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 18
+        },
+        {
+          "name": "Heron Room",
+          "seats": 24
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 27
+        }
+      ],
+      "expected": {
+        "venue": "Heron Room",
+        "spare": 4
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "3f806dd96d0b56a44ec6c4227ca3ace6edafdc8443c44ca27d6cca6074a245f1",
+        "explicit": "ccd475fc68d24683bc0fcfa6bf34ca23501fc59f747587f1b61b846f29e6ab87"
+      }
+    },
+    {
+      "case_id": "V12",
+      "attendance": 46,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 32
+        },
+        {
+          "name": "Opal Room",
+          "seats": 12
+        },
+        {
+          "name": "Marsh Hall",
+          "seats": 52
+        }
+      ],
+      "expected": {
+        "venue": "Marsh Hall",
+        "spare": 6
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "413b5c6b11ea842caea562291e58fb603167e6c70f14b0f43c118de0b26bc340",
+        "original": "1c88a90f69dcd15791a4f83d4238aad95248e6c983283779fc34e09ff202b918"
+      }
+    },
+    {
+      "case_id": "V13",
+      "attendance": 77,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 79
+        },
+        {
+          "name": "Opal Room",
+          "seats": 77
+        },
+        {
+          "name": "Heron Room",
+          "seats": 89
+        }
+      ],
+      "expected": {
+        "venue": "Opal Room",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "34a64d383801fe9831a9532ca297867665746079b6e0ca8f443d3fcbe7031a35",
+        "explicit": "895cf89851391f1730f9d57da8b7fa9eedd3fcb0b8cd7d2435c75c3e1cf2d467"
+      }
+    },
+    {
+      "case_id": "V14",
+      "attendance": 16,
+      "venues": [
+        {
+          "name": "Willow Hall",
+          "seats": 23
+        },
+        {
+          "name": "Pine Hall",
+          "seats": 7
+        },
+        {
+          "name": "Opal Room",
+          "seats": 16
+        }
+      ],
+      "expected": {
+        "venue": "Opal Room",
+        "spare": 0
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "ac7cb8f508ea8b6abad028791b612069254317d2723a851b74c06639c81e7313",
+        "original": "cf39e2ef0785a9e7794ed5a7bd608e649cc8e46c1f0d0ba769ece384b2b37028"
+      }
+    },
+    {
+      "case_id": "V15",
+      "attendance": 61,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 61
+        },
+        {
+          "name": "Finch Loft",
+          "seats": 59
+        },
+        {
+          "name": "Silver Hall",
+          "seats": 24
+        }
+      ],
+      "expected": {
+        "venue": "Amber Loft",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "1e6a407906c29f98756686e3fa46b5ac18f1dcb95a0dfaeaf3645aeb4e6269f7",
+        "explicit": "ccd7e3b97a39c2062333430f461f1fd08c90f06cfbe6007b29b8f09e759f53ab"
+      }
+    },
+    {
+      "case_id": "V16",
+      "attendance": 60,
+      "venues": [
+        {
+          "name": "Amber Loft",
+          "seats": 65
+        },
+        {
+          "name": "Marsh Hall",
+          "seats": 67
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 61
+        }
+      ],
+      "expected": {
+        "venue": "Birch Loft",
+        "spare": 1
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "89cb63567e3f2fbafa68a6d64f4de88264cd0b3210c01cfef2c7da262103f46c",
+        "original": "27824deaa1b7c56b8c4aae51bcc2035d26c307b4d32307178ef9130e03894f3e"
+      }
+    },
+    {
+      "case_id": "V17",
+      "attendance": 65,
+      "venues": [
+        {
+          "name": "Finch Loft",
+          "seats": 70
+        },
+        {
+          "name": "Beryl Room",
+          "seats": 71
+        },
+        {
+          "name": "Amber Loft",
+          "seats": 48
+        }
+      ],
+      "expected": {
+        "venue": "Finch Loft",
+        "spare": 5
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "aec9c077f56e3a0538d4d7093472f8a3cc5b71ba71b14af53de945293daae3e4",
+        "explicit": "8233f898733034d3133e84932a85b2cedb66e1c36292d0ccd4c935bf4e2dbf0d"
+      }
+    },
+    {
+      "case_id": "V18",
+      "attendance": 70,
+      "venues": [
+        {
+          "name": "Linden Loft",
+          "seats": 55
+        },
+        {
+          "name": "Willow Hall",
+          "seats": 76
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 6
+        }
+      ],
+      "expected": {
+        "venue": "Willow Hall",
+        "spare": 6
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "c82ef131603d3c1b6c3481701f76c4bd84a0b7e1be4e3306aa020b85c7fb4827",
+        "original": "c6b7a92e0883eae495f72313676d5bceb0d89a32332d60739fafa063d4205099"
+      }
+    },
+    {
+      "case_id": "V19",
+      "attendance": 47,
+      "venues": [
+        {
+          "name": "Silver Hall",
+          "seats": 47
+        },
+        {
+          "name": "Heron Room",
+          "seats": 61
+        },
+        {
+          "name": "Finch Loft",
+          "seats": 58
+        }
+      ],
+      "expected": {
+        "venue": "Silver Hall",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "9f9cecae6aec8dcd0633ce72b52e536aa9e2131655193ee2ceda828fbc14f974",
+        "explicit": "94970880e0d2e5128c11986a38fdd2134545fa40c41438ba0bd9cc9a8fbd4196"
+      }
+    },
+    {
+      "case_id": "V20",
+      "attendance": 38,
+      "venues": [
+        {
+          "name": "Linden Loft",
+          "seats": 45
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 38
+        },
+        {
+          "name": "Silver Hall",
+          "seats": 30
+        }
+      ],
+      "expected": {
+        "venue": "Birch Loft",
+        "spare": 0
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "28212c169b91a82841f58c27ae3508c1175afd36676f8b55755a4bc18de4979b",
+        "original": "5eb326e949e673884dd0cb076f8a13033a6d3bf2d5c6c2371953ebe0bc23ce0a"
+      }
+    },
+    {
+      "case_id": "V21",
+      "attendance": 49,
+      "venues": [
+        {
+          "name": "Heron Room",
+          "seats": 20
+        },
+        {
+          "name": "Silver Hall",
+          "seats": 27
+        },
+        {
+          "name": "Finch Loft",
+          "seats": 49
+        }
+      ],
+      "expected": {
+        "venue": "Finch Loft",
+        "spare": 0
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "68d33979a3b5f64edc0f1621d27e693c4b5e8dcbaf8ecb75e1e95b28481ef45f",
+        "explicit": "f10c2ef2751a6b6e2d230ba48f37aca3a9c42d675152f4d7b13c68bef276805c"
+      }
+    },
+    {
+      "case_id": "V22",
+      "attendance": 40,
+      "venues": [
+        {
+          "name": "Marsh Hall",
+          "seats": 43
+        },
+        {
+          "name": "Linden Loft",
+          "seats": 42
+        },
+        {
+          "name": "Quartz Hall",
+          "seats": 55
+        }
+      ],
+      "expected": {
+        "venue": "Linden Loft",
+        "spare": 2
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "23df5d019fb61ca954ea22eb381ec415f45916ece6b454611c57b14c55804286",
+        "original": "aac3d164908684c79c23b755df032d33fbc250816adeb2f975e7f4b4b0381387"
+      }
+    },
+    {
+      "case_id": "V23",
+      "attendance": 48,
+      "venues": [
+        {
+          "name": "Marsh Hall",
+          "seats": 52
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 43
+        },
+        {
+          "name": "Heron Room",
+          "seats": 50
+        }
+      ],
+      "expected": {
+        "venue": "Heron Room",
+        "spare": 2
+      },
+      "arm_order": [
+        "original",
+        "explicit"
+      ],
+      "request_sha256": {
+        "original": "97b67c5ef6bc4d6f1f9c7288222f0c712c5dc2f9e14fd7df3c8912743a68ae4a",
+        "explicit": "5827cd563da9a7ce53e3e1699ce9d5182678a275fdfc687dbfa26e7472177988"
+      }
+    },
+    {
+      "case_id": "V24",
+      "attendance": 64,
+      "venues": [
+        {
+          "name": "Quartz Hall",
+          "seats": 68
+        },
+        {
+          "name": "Birch Loft",
+          "seats": 18
+        },
+        {
+          "name": "Finch Loft",
+          "seats": 15
+        }
+      ],
+      "expected": {
+        "venue": "Quartz Hall",
+        "spare": 4
+      },
+      "arm_order": [
+        "explicit",
+        "original"
+      ],
+      "request_sha256": {
+        "explicit": "7a536470b153c63bad3fa7cfddd834629d8c3ae39bce31eadc1cddbd9a603fa8",
+        "original": "3b010a47094e78ca735516c238c6fe104b6af41e3e8437a21f4abcbc70bd4884"
+      }
+    }
+  ]
+}

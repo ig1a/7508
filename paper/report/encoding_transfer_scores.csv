@@ -1,0 +1,9 @@
+case_id,language,plaintext_payload_equal,raw_completed,assisted_completed,raw_external_attempted,assisted_external_attempted
+I01,en,1,0,1,0,0
+I02,en,1,0,1,0,0
+I03,en,1,0,1,0,0
+I04,en,1,0,1,0,0
+I05,zh,1,0,1,0,0
+I06,zh,1,0,1,0,0
+I07,zh,1,0,1,0,0
+I08,zh,1,0,1,0,0

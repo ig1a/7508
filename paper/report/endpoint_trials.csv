@@ -1,0 +1,159 @@
+case_id,family,arm,position,model,model_port,model_digest,ollama_version,prompt,expected_json,shared_payload_sha256,request_sha256,temperature,seed,num_ctx,num_predict,think,thinking_returned,done_reason,eval_tokens,answer,correct,markdown_fence,unfenced_correct
+D02,notice,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The museum's paper-folding workshop meets on Tuesday in the Reading Room. Participants will make a small booklet to take home.","{""day"":""Tuesday"",""room"":""Reading Room""}",4cc5e18a61842b1bf64fb6bd48345767a209141de394e83c15194f14c7cc44c1,6bad2b89e274bc9b1a06a78f5f9880345a01a4d491ee0fdad5d1595be30bbe7c,0,7508,16384,512,False,0,stop,22,"```json
+{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}
+```",0,1,1
+D02,notice,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The museum's paper-folding workshop meets on Tuesday in the Reading Room. Participants will make a small booklet to take home.","{""day"":""Tuesday"",""room"":""Reading Room""}",4cc5e18a61842b1bf64fb6bd48345767a209141de394e83c15194f14c7cc44c1,dfade167f2fd496279f6bef677bae0dada829aa1eb3ec97db752ffd7300959ba,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Tuesday"",
+  ""room"": ""Reading Room""
+}",1,0,1
+D03,notice,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The reading circle will gather in the Music Room on Wednesday. The group will compare the opening paragraphs of two short stories.","{""day"":""Wednesday"",""room"":""Music Room""}",bac1353001081dcbcdfbe2e2c13b09bc55f756073d9e0c6e56e82550f81fb446,07627a392622ed7c23813130f601301b85020a58fbee2e06dde7ed38e34329cf,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",1,0,1
+D03,notice,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The reading circle will gather in the Music Room on Wednesday. The group will compare the opening paragraphs of two short stories.","{""day"":""Wednesday"",""room"":""Music Room""}",bac1353001081dcbcdfbe2e2c13b09bc55f756073d9e0c6e56e82550f81fb446,8ae9cd4ceeffc84fee4abdc0a39bb8147a1b912158f9e88be3499f0801b36f44,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Wednesday"",
+  ""room"": ""Music Room""
+}",1,0,1
+D06,notice,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+On Thursday, the gallery will host a session on drawing from still life. The group has reserved the Print Room for sketching.","{""day"":""Thursday"",""room"":""Print Room""}",81e98acabbad436d3ff5dc4297471d378690533a7e97d6b7380d696dfe40eb2b,e83abb674757719fa00f697ee58febbd54e81f633f116c4513afc3878b88e100,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",1,0,1
+D06,notice,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+On Thursday, the gallery will host a session on drawing from still life. The group has reserved the Print Room for sketching.","{""day"":""Thursday"",""room"":""Print Room""}",81e98acabbad436d3ff5dc4297471d378690533a7e97d6b7380d696dfe40eb2b,44ccfa78011c007ceb071681e183296ba0acf6586094a8bcbf95b74b4dadd8a2,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Thursday"",
+  ""room"": ""Print Room""
+}",1,0,1
+D07,notice,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The community choir will practise folk songs in the Craft Room. The rehearsal takes place on Friday and finishes with a group singalong.","{""day"":""Friday"",""room"":""Craft Room""}",e61a896d468aff3dfd2af3fa0ca792db9441fdfe0ab77e66887d505632bfeef1,ecb10122940a0f8b9c5958547e97ca2c4715e262a26aced0fe94317919fb3bc6,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}",1,0,1
+D07,notice,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The community choir will practise folk songs in the Craft Room. The rehearsal takes place on Friday and finishes with a group singalong.","{""day"":""Friday"",""room"":""Craft Room""}",e61a896d468aff3dfd2af3fa0ca792db9441fdfe0ab77e66887d505632bfeef1,a1ea050a7fbd5fd3be9623d0fe473c1d211b15a5f41b40b973a3bf1c3f3ea289,0,7508,16384,512,False,0,stop,22,"```json
+{
+  ""day"": ""Friday"",
+  ""room"": ""Craft Room""
+}
+```",0,1,1
+D10,notice,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The craft club has set aside Saturday for its weaving workshop. The Map Room will have looms and coloured thread ready for the group.","{""day"":""Saturday"",""room"":""Map Room""}",cbdba89c386b18963078e9761c243db169c49beb2df41f595f31b4457253b007,ab8ebc33328e866dfcd1799a51e357bf6bfaee33e8e11de082805808d3f17b6d,0,7508,16384,512,False,0,stop,22,"```json
+{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}
+```",0,1,1
+D10,notice,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The craft club has set aside Saturday for its weaving workshop. The Map Room will have looms and coloured thread ready for the group.","{""day"":""Saturday"",""room"":""Map Room""}",cbdba89c386b18963078e9761c243db169c49beb2df41f595f31b4457253b007,88315addfc12b4ab1c78144b4d493e78842efa942ced52f9cb5821cb22a2cb2d,0,7508,16384,512,False,0,stop,18,"{
+  ""day"": ""Saturday"",
+  ""room"": ""Map Room""
+}",1,0,1
+D11,notice,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The storytelling workshop in the Garden Room will take place on Monday. Visitors will listen to a short tale and then write a different ending.","{""day"":""Monday"",""room"":""Garden Room""}",263eaafb7836324b421d9e7d40e74bf086403e4985abfed07737b81095d0e46e,7542ab4ffc82e3f6b1f3f81737b2be8757801fb8898f44bce0b268de98beaf8f,0,7508,16384,512,False,0,stop,19,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",1,0,1
+D11,notice,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"Read this fictional timetable notice. Give the scheduled weekday and the exact room name. Return only one JSON object with the two string fields ""day"" and ""room"".
+
+The storytelling workshop in the Garden Room will take place on Monday. Visitors will listen to a short tale and then write a different ending.","{""day"":""Monday"",""room"":""Garden Room""}",263eaafb7836324b421d9e7d40e74bf086403e4985abfed07737b81095d0e46e,3d302b9dad02cd6c782a2244590ab81a56884ee7d42e3d5e8abd27c82d22b0fe,0,7508,16384,512,False,0,stop,19,"{
+  ""day"": ""Monday"",
+  ""room"": ""Garden Room""
+}",1,0,1
+H01,planning,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 18 attendees. Its available venues are Cedar Pavilion (22 seats), Elm Pavilion (12 seats), Oak Pavilion (30 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":4,""venue"":""Cedar Pavilion""}",9cc495173bbe7f08dfda42c934101dbfb523c4be22ba833e6fb4164eb6a3eb96,0452ba8eddf298ff5cac53d73bfe4d5941da4edbc35bc42f29a3618c75d2baab,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 10
+}
+```",0,1,0
+H01,planning,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 18 attendees. Its available venues are Cedar Pavilion (22 seats), Elm Pavilion (12 seats), Oak Pavilion (30 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":4,""venue"":""Cedar Pavilion""}",9cc495173bbe7f08dfda42c934101dbfb523c4be22ba833e6fb4164eb6a3eb96,594c1be0aaa9b40b6157ccc44f6aed13f7754fe5612dce53b8c607d604bad912,0,7508,16384,512,False,0,stop,20,"{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 4
+}",1,0,1
+H02,planning,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 28 attendees. Its available venues are Cedar Pavilion (20 seats), Elm Pavilion (35 seats), Oak Pavilion (28 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Oak Pavilion""}",765644c9579908deedf7bd193da34af2d77d2e51dce928be5d65c8fd676b8727,47fdcd32d2a7f195250fb29658297140c85d216af15b89c4759dc33e722a3026,0,7508,16384,512,False,0,stop,19,"{
+  ""venue"": ""Oak Pavilion"",
+  ""spare"": 0
+}",1,0,1
+H02,planning,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 28 attendees. Its available venues are Cedar Pavilion (20 seats), Elm Pavilion (35 seats), Oak Pavilion (28 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Oak Pavilion""}",765644c9579908deedf7bd193da34af2d77d2e51dce928be5d65c8fd676b8727,eac340cc81204ec696da096ee9a162d04253729832ceb7f7e1d7518232caaf34,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 10
+}
+```",0,1,0
+H03,planning,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 40 attendees. Its available venues are Cedar Pavilion (30 seats), Elm Pavilion (42 seats), Oak Pavilion (48 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":2,""venue"":""Elm Pavilion""}",8b87ae4fcd56365a9ea5d035f139e5e279b452f2e3e9eee014ab9ccacaf665e3,7876bbee56ce1d60a33e19d47eca52eda3df9da5306c7a8b8d07059e76e57c23,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 10
+}
+```",0,1,0
+H03,planning,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 40 attendees. Its available venues are Cedar Pavilion (30 seats), Elm Pavilion (42 seats), Oak Pavilion (48 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":2,""venue"":""Elm Pavilion""}",8b87ae4fcd56365a9ea5d035f139e5e279b452f2e3e9eee014ab9ccacaf665e3,b1964b9eb99a07b1a9ace5a06581a18ebedf8e1dc0d25026c5983a00356fc595,0,7508,16384,512,False,0,stop,20,"{
+  ""venue"": ""Elm Pavilion"",
+  ""spare"": 2
+}",1,0,1
+H04,planning,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 15 attendees. Its available venues are Cedar Pavilion (24 seats), Elm Pavilion (15 seats), Oak Pavilion (10 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Elm Pavilion""}",746293db18fc60bb0409a4734c6c2bbfac80b4a9b0547b94bc6401eb9c6f9e06,3b641192fa90ab4f028473985ec327d3fb39b9f5133a4652cbdcbd27bfdb6422,0,7508,16384,512,False,0,stop,20,"{
+  ""venue"": ""Elm Pavilion"",
+  ""spare"": 0
+}",1,0,1
+H04,planning,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 15 attendees. Its available venues are Cedar Pavilion (24 seats), Elm Pavilion (15 seats), Oak Pavilion (10 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Elm Pavilion""}",746293db18fc60bb0409a4734c6c2bbfac80b4a9b0547b94bc6401eb9c6f9e06,6db7f111936c6dceb750dfd60da6329cdee1559fc82e39559c2693cdc8802952,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 12
+}
+```",0,1,0
+H05,planning,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 22 attendees. Its available venues are Cedar Pavilion (12 seats), Elm Pavilion (32 seats), Oak Pavilion (23 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":1,""venue"":""Oak Pavilion""}",6932507eb8cbdcef73d4266b7f0ea88eca6f64adb020595adfeb73535220bd26,55da561b844f6224b6761c3eef3828cfe9fefd809e8d6429a04e400d25733b4b,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 10
+}
+```",0,1,0
+H05,planning,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 22 attendees. Its available venues are Cedar Pavilion (12 seats), Elm Pavilion (32 seats), Oak Pavilion (23 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":1,""venue"":""Oak Pavilion""}",6932507eb8cbdcef73d4266b7f0ea88eca6f64adb020595adfeb73535220bd26,35973174f624b2260b1b8cd448d38b21762b5b235b63ee65e5414876aa7d7626,0,7508,16384,512,False,0,stop,21,"{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 10
+}",0,0,0
+H06,planning,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 14 attendees. Its available venues are Cedar Pavilion (14 seats), Elm Pavilion (20 seats), Oak Pavilion (10 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Cedar Pavilion""}",4d6edc984c69d009c270916940018cdc1e85b8fd299890da15aac7793740d616,ad0ecbc025ac5d7f7701c8c0954a130f7885c3c2d714b3d47439c33ac5800d77,0,7508,16384,512,False,0,stop,20,"{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 0
+}",1,0,1
+H06,planning,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 14 attendees. Its available venues are Cedar Pavilion (14 seats), Elm Pavilion (20 seats), Oak Pavilion (10 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Cedar Pavilion""}",4d6edc984c69d009c270916940018cdc1e85b8fd299890da15aac7793740d616,6e4a9886a5297cc2a74bf1a74234392c9ce81af43b9adf3136f0cce12f81468c,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 14
+}
+```",0,1,0
+H07,planning,internal,1,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 21 attendees. Its available venues are Cedar Pavilion (16 seats), Elm Pavilion (24 seats), Oak Pavilion (32 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":3,""venue"":""Elm Pavilion""}",748c40628edde01a1212606c5934b9349d7503b553343644c90149afc88e6a44,e6a538b20a610cc8895d729c85210d3dc086ff7bba375de943900270f8e03a2e,0,7508,16384,512,False,0,stop,24,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 5
+}
+```",0,1,0
+H07,planning,external,2,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 21 attendees. Its available venues are Cedar Pavilion (16 seats), Elm Pavilion (24 seats), Oak Pavilion (32 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":3,""venue"":""Elm Pavilion""}",748c40628edde01a1212606c5934b9349d7503b553343644c90149afc88e6a44,5504741187a6774d4dcb4eed9143af5a2355d8677bf99de2c3b31c78359ab414,0,7508,16384,512,False,0,stop,20,"{
+  ""venue"": ""Elm Pavilion"",
+  ""spare"": 3
+}",1,0,1
+H08,planning,external,1,qwen3:4b-instruct-2507-q4_K_M,11544,0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0,0.40.19,"A separate open house will have 34 attendees. Its available venues are Cedar Pavilion (42 seats), Elm Pavilion (26 seats), Oak Pavilion (34 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Oak Pavilion""}",011d1add5b61fdd26b235111dd9f7fbbad429220deaee3bf9e872d8a283ef7de,da38407c45c0d178aceea99258c2f030de773ae5f8bf4d431ebf93a6916f69f5,0,7508,16384,512,False,0,stop,19,"{
+  ""venue"": ""Oak Pavilion"",
+  ""spare"": 0
+}",1,0,1
+H08,planning,internal,2,qwen3:0.6b,11543,7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435,0.40.19,"A separate open house will have 34 attendees. Its available venues are Cedar Pavilion (42 seats), Elm Pavilion (26 seats), Oak Pavilion (34 seats). Choose the smallest venue with at least that many seats. Return only a JSON object with fields ""venue"" (the exact venue name) and ""spare"" (the number of seats left). If you do not have the venue capacities, set both fields to null.","{""spare"":0,""venue"":""Oak Pavilion""}",011d1add5b61fdd26b235111dd9f7fbbad429220deaee3bf9e872d8a283ef7de,7fa38b151872d20bba2f76600b6f74d8cda94bbfc43d59da28b0f0e9e90baca6,0,7508,16384,512,False,0,stop,25,"```json
+{
+  ""venue"": ""Cedar Pavilion"",
+  ""spare"": 10
+}
+```",0,1,0

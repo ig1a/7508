@@ -31,6 +31,16 @@ python -m report.verify_optimized
 python -m report.verify_prompt_pair
 ```
 
+### Run a fresh local demo of the two headline decisions
+
+The [offline demo](scripts/paper_demo.py) uses the same archived fixtures but computes new answers. It runs the capacity rule and compares the three booking policies using an **in-memory** relay and directory. It requires no Ollama or services. From the checkout of `main`, with the pinned `7508-paper` clone alongside it, run:
+
+```sh
+python scripts/paper_demo.py ../7508-paper/paper
+```
+
+Expect **32/32** correct capacity plans without a directory call, **24/24** selective booking answers matching the archived results, and **24/24** abstentions for each booking control. Each mock recipient sees 24 queries containing only the venue code and time slot. This demo reconstructs the decision logic; it does not exercise the original gate, HTTP stack, or model.
+
 ## Rerun the offline content-detection benchmark (§IV-A, Fig. 2)
 
 The [published aggregate CSV](https://github.com/ig1a/7508/blob/b55194568b0f7e7b8dcd15f8c60c011d0cf4d47d/evaluation/results/M1_offline_detection_by_group.csv) records 61/80 confidential inputs flagged and 5/40 public inputs incorrectly flagged. The 19 confidential misses are 17/20 document excerpts and 2/20 connection strings. These are detection counts, not deliveries or policy decisions.
